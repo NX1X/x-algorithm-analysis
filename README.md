@@ -1,6 +1,7 @@
 # X "For You" Algorithm - Analysis
 
 [![Views](https://hits.sh/github.com/NX1X/x-algorithm-analysis.svg?label=views&color=1f6feb)](https://hits.sh/github.com/NX1X/x-algorithm-analysis/)
+[![Uploaded](https://img.shields.io/badge/uploaded-May%202026-1f6feb)](https://github.com/NX1X/x-algorithm-analysis)
 
 📂 **Overview** · 🔧 [Technical](TECHNICAL_CONCLUSIONS.md) · 👤 [For Users](WHAT_USERS_SHOULD_KNOW.md)
 
